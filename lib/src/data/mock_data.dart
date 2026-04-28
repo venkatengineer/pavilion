@@ -1,0 +1,82 @@
+import '../models.dart';
+
+const mockPlayers = [
+  Player(
+    name: 'Aarav Singh',
+    team: 'Mumbai Meteors',
+    role: 'Opener',
+    rating: 9.4,
+    votes: 18420,
+    trend: 22,
+    ratingHistory: [7.5, 7.8, 8.2, 8.7, 8.9, 9.1, 9.4],
+  ),
+  Player(
+    name: 'Rohan Iyer',
+    team: 'Chennai Kings',
+    role: 'Spinner',
+    rating: 9.1,
+    votes: 17110,
+    trend: 18,
+    ratingHistory: [8.2, 8.0, 8.4, 8.8, 8.7, 9.0, 9.1],
+  ),
+  Player(
+    name: 'Kabir Mehta',
+    team: 'Delhi Strikers',
+    role: 'Finisher',
+    rating: 8.9,
+    votes: 15880,
+    trend: 31,
+    ratingHistory: [6.8, 7.1, 7.6, 8.1, 8.4, 8.7, 8.9],
+  ),
+  Player(
+    name: 'Dev Patel',
+    team: 'Bengal Tigers',
+    role: 'Pacer',
+    rating: 8.7,
+    votes: 14340,
+    trend: 16,
+    ratingHistory: [7.2, 7.4, 7.9, 8.0, 8.3, 8.5, 8.7],
+  ),
+  Player(
+    name: 'Vivaan Rao',
+    team: 'Gujarat Falcons',
+    role: 'All-rounder',
+    rating: 8.4,
+    votes: 12100,
+    trend: 11,
+    ratingHistory: [7.9, 7.7, 8.0, 8.1, 8.1, 8.3, 8.4],
+  ),
+];
+
+final mockMatches = [
+  CricketMatch(
+    id: 1,
+    teamA: 'Mumbai Meteors',
+    teamB: 'Chennai Kings',
+    status: 'Live',
+    venue: 'Wankhede Stadium',
+    score: '178/4 - 17.2 ov',
+    popularity: 92,
+    players: [mockPlayers[0], mockPlayers[1], mockPlayers[4]],
+  ),
+  CricketMatch(
+    id: 2,
+    teamA: 'Delhi Strikers',
+    teamB: 'Bengal Tigers',
+    status: 'Live',
+    venue: 'Kotla Arena',
+    score: '94/2 - 9.5 ov',
+    popularity: 78,
+    players: [mockPlayers[2], mockPlayers[3], mockPlayers[0]],
+  ),
+  CricketMatch(
+    id: 3,
+    teamA: 'Gujarat Falcons',
+    teamB: 'Hyderabad Heat',
+    status: 'Completed',
+    venue: 'Motera Bowl',
+    score: 'Falcons won by 18 runs',
+    popularity: 64,
+    players: [mockPlayers[4], mockPlayers[2], mockPlayers[1]],
+  ),
+];
